@@ -4,9 +4,11 @@
 Official implementation of ICCV 2025 paper [Representation Shift: Unifying Token Compression with FlashAttention](https://arxiv.org/abs/2508.00367).
 
 ## 1. Setup 
+```
 conda create -n rep_shift python=3.10
 conda activate rep_shift
 conda env create -n rep_shift -f rep_shift.yml
+```
 
 # 2. Evaluation
 ```
